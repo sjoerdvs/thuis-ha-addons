@@ -15,6 +15,12 @@ Inloggen gaat via **Cloudflare Access**; de Cloudflared-add-on maakt Thuis berei
 
 Zonder `cf_access_team` en `cf_access_aud` weigert Thuis elk verzoek.
 
+## Warmtepomp zonder Tuya-cloud
+
+Staat de warmtepomp in Home Assistant via de integratie Tuya Local, dan leest Thuis hem daar vanzelf uit.
+Thuis krijgt daarvoor toegang tot de API van Home Assistant (`homeassistant_api`) en leest er alleen mee.
+Lukt het niet, dan gebruikt Thuis de Tuya-cloud, als die gekoppeld is.
+
 ## Data
 
 Database (`thuis-data.duckdb`) en kluis (`thuis-kluis.json`) staan in de map

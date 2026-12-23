@@ -1,7 +1,7 @@
 # Thuis-EMS als Home Assistant-add-on. Het image bouwt GitHub Actions (.github/workflows/ha-addon.yml);
 # de versie zet de workflow zelf (1.0.<runnummer>) bij het publiceren naar thuis-ha-addons.
 name: Thuis
-version: "1.0.29"
+version: "1.0.30"
 slug: thuis
 description: Thuis-EMS op je eigen Home Assistant (Cloudflare Access voor het inloggen)
 url: https://github.com/sjoerdvs/Thuis-EMS
@@ -22,6 +22,8 @@ map:
   - addon_config:rw
 # Tijdens een back-up even stoppen: dan is het DuckDB-bestand altijd heel.
 backup: cold
+# De warmtepomp uitlezen via Tuya Local in Home Assistant, zonder Tuya-cloud (connectors/home_assistant.py).
+homeassistant_api: true
 options:
   cf_access_team: ""
   cf_access_aud: ""
